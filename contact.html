@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Wanderlust — Get in touch with our travel team for questions, partnerships, or recommendations." />
+  <title>Contact Us — Wanderlust</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>" />
+</head>
+<body class="page-contact">
+
+  <!-- ── Navigation ───────────────────────────────────── -->
+  <nav class="navbar light">
+    <a href="index.html" class="nav-logo">Wander<span>lust</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="index.html#results-section" class="nav-cta">Explore</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── Page Banner ──────────────────────────────────── -->
+  <section class="page-banner">
+    <div class="page-banner-bg" style="background-image:url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1600&q=80');"></div>
+    <div class="page-banner-overlay"></div>
+    <div class="page-banner-content">
+      <p class="page-banner-eyebrow">Get in Touch</p>
+      <h1>We'd Love to <em>Hear</em><br>From You</h1>
+    </div>
+  </section>
+
+  <!-- ── Contact Section ──────────────────────────────── -->
+  <section class="contact-section">
+    <div class="contact-grid">
+
+      <!-- Info Column -->
+      <div class="contact-info">
+        <p class="section-label">Contact Us</p>
+        <h2>Let's Start a <em>Conversation</em></h2>
+        <p>
+          Whether you have a question about a destination, want to suggest a hidden gem,
+          or are interested in partnering with us — we're always happy to hear from fellow
+          travellers and explorers.
+        </p>
+
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="ci-icon">📍</div>
+            <div class="ci-text">
+              <strong>Our Base</strong>
+              <span>Nomadic — we work from wherever the Wi-Fi flows</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">✉️</div>
+            <div class="ci-text">
+              <strong>Email Us</strong>
+              <span>hello@wanderlust-travel.com</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">📞</div>
+            <div class="ci-text">
+              <strong>Phone</strong>
+              <span>+1 (555) 012-3456 — Mon–Fri, 9am–5pm GMT</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">⏰</div>
+            <div class="ci-text">
+              <strong>Response Time</strong>
+              <span>We typically reply within 24–48 hours</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Map-style visual -->
+        <div style="
+          margin-top:2.5rem;
+          padding:1.5rem;
+          background:var(--sand);
+          border-radius:var(--radius-lg);
+          border:1px solid var(--sand-dark);
+        ">
+          <p style="font-size:.8rem;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin-bottom:.8rem;">Our Favourites Right Now</p>
+          <div style="display:flex;flex-direction:column;gap:.6rem;">
+            <div style="display:flex;align-items:center;gap:.8rem;font-size:.9rem;font-weight:300;color:var(--text-mid);">
+              <span>🇮🇸</span> Sofia is in Iceland chasing aurora
+            </div>
+            <div style="display:flex;align-items:center;gap:.8rem;font-size:.9rem;font-weight:300;color:var(--text-mid);">
+              <span>🇯🇵</span> Yuki is exploring rural Kyushu
+            </div>
+            <div style="display:flex;align-items:center;gap:.8rem;font-size:.9rem;font-weight:300;color:var(--text-mid);">
+              <span>🇲🇦</span> Marco just wrapped a Sahara shoot
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form Column -->
+      <div class="contact-form-wrap">
+        <!-- The actual form -->
+        <div id="formContent">
+          <h3 class="form-title">Send a Message</h3>
+          <p class="form-subtitle">All fields marked are required</p>
+
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <!-- Name -->
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your name"
+                  autocomplete="name"
+                />
+                <p class="error-msg" id="nameErr"></p>
+              </div>
+              <!-- Email -->
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@email.com"
+                  autocomplete="email"
+                />
+                <p class="error-msg" id="emailErr"></p>
+              </div>
+            </div>
+
+            <!-- Subject -->
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <select id="subject" name="subject">
+                <option value="">— Select a subject —</option>
+                <option value="destination">Destination Recommendation</option>
+                <option value="partnership">Partnership & Collaboration</option>
+                <option value="correction">Content Correction</option>
+                <option value="press">Press & Media</option>
+                <option value="other">General Enquiry</option>
+              </select>
+              <p class="error-msg" id="subjectErr"></p>
+            </div>
+
+            <!-- Message -->
+            <div class="form-group">
+              <label for="message">Your Message *</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Tell us what's on your mind — a destination you love, a question about travel, or anything else…"
+              ></textarea>
+              <p class="error-msg" id="messageErr"></p>
+            </div>
+
+            <!-- Newsletter checkbox -->
+            <div class="form-group" style="display:flex;align-items:center;gap:.75rem;margin-bottom:1.6rem;">
+              <input
+                type="checkbox"
+                id="newsletter"
+                name="newsletter"
+                style="width:18px;height:18px;accent-color:var(--gold);cursor:pointer;"
+              />
+              <label for="newsletter" style="font-size:.85rem;font-weight:300;color:var(--text-mid);letter-spacing:0;text-transform:none;cursor:pointer;margin:0;">
+                Subscribe to our monthly travel inspiration newsletter
+              </label>
+            </div>
+
+            <button type="submit" class="submit-btn">
+              ✈️ &nbsp;Send Message
+            </button>
+          </form>
+        </div>
+
+        <!-- Success message (hidden until form submitted) -->
+        <div class="form-success" id="formSuccess">
+          <div class="success-icon">✉️</div>
+          <h3>Message Sent!</h3>
+          <p>
+            Thank you for reaching out. One of our team members will get
+            back to you within 24–48 hours.
+          </p>
+          <p style="margin-top:1rem;">
+            <em style="font-family:var(--font-display);font-size:1.1rem;color:var(--gold);">Safe travels! 🌍</em>
+          </p>
+          <a
+            href="index.html"
+            style="display:inline-block;margin-top:1.8rem;padding:.75rem 1.8rem;background:var(--navy);color:var(--white);font-family:var(--font-body);font-size:.78rem;font-weight:500;letter-spacing:.15em;text-transform:uppercase;border-radius:var(--radius);text-decoration:none;"
+          >
+            Back to Exploring →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FAQ Strip ─────────────────────────────────────── -->
+  <section style="padding:5rem 5%;background:var(--sand);">
+    <div style="max-width:800px;margin:0 auto;text-align:center;">
+      <p class="section-label" style="display:flex;justify-content:center;margin-bottom:.8rem;">FAQ</p>
+      <h2 style="font-family:var(--font-display);font-size:clamp(1.9rem,3.5vw,2.4rem);font-weight:400;color:var(--navy);margin-bottom:3rem;">
+        Common <em style="font-style:italic;">Questions</em>
+      </h2>
+      <div style="display:flex;flex-direction:column;gap:1.5rem;text-align:left;">
+        <details style="background:var(--white);border-radius:var(--radius);padding:1.4rem;border:1px solid var(--sand-dark);cursor:pointer;">
+          <summary style="font-weight:500;color:var(--navy);font-size:.95rem;list-style:none;display:flex;justify-content:space-between;">
+            Do you take sponsored or paid placements? <span style="color:var(--gold);">+</span>
+          </summary>
+          <p style="margin-top:1rem;font-size:.88rem;font-weight:300;color:var(--text-mid);line-height:1.7;">
+            Never. Every destination we recommend is genuinely vetted by our team. Our editorial independence is our most important asset.
+          </p>
+        </details>
+        <details style="background:var(--white);border-radius:var(--radius);padding:1.4rem;border:1px solid var(--sand-dark);cursor:pointer;">
+          <summary style="font-weight:500;color:var(--navy);font-size:.95rem;list-style:none;display:flex;justify-content:space-between;">
+            Can I suggest a destination or hidden gem? <span style="color:var(--gold);">+</span>
+          </summary>
+          <p style="margin-top:1rem;font-size:.88rem;font-weight:300;color:var(--text-mid);line-height:1.7;">
+            Absolutely — and we love it! Use the form above to send us your recommendations. Our editorial team reviews every submission.
+          </p>
+        </details>
+        <details style="background:var(--white);border-radius:var(--radius);padding:1.4rem;border:1px solid var(--sand-dark);cursor:pointer;">
+          <summary style="font-weight:500;color:var(--navy);font-size:.95rem;list-style:none;display:flex;justify-content:space-between;">
+            Do you offer travel booking services? <span style="color:var(--gold);">+</span>
+          </summary>
+          <p style="margin-top:1rem;font-size:.88rem;font-weight:300;color:var(--text-mid);line-height:1.7;">
+            We're a content and inspiration platform, not a booking service. We provide the inspiration and research — you book with your favourite travel providers.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">Wander<span>lust</span></a>
+        <p>Your trusted guide to the world's most extraordinary destinations. Travel thoughtfully, explore boldly.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html?q=beach">Beaches</a></li>
+          <li><a href="index.html?q=temple">Temples</a></li>
+          <li><a href="index.html?q=Japan">Japan</a></li>
+          <li><a href="index.html?q=Iceland">Iceland</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Destinations</h4>
+        <ul>
+          <li><a href="index.html?q=Egypt">Egypt</a></li>
+          <li><a href="index.html?q=Morocco">Morocco</a></li>
+          <li><a href="index.html?q=Italy">Italy</a></li>
+          <li><a href="index.html?q=Peru">Peru</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Wanderlust. Crafted with ❤️ for travellers everywhere.</p>
+      <div class="social-links">
+        <a href="#" class="social-link" aria-label="Instagram">📸</a>
+        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+        <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

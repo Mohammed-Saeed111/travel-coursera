@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Wanderlust — Curated travel recommendations for beaches, temples, and countries around the world." />
+  <title>Wanderlust — Discover the World</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>" />
+</head>
+<body class="page-home">
+
+  <!-- ── Navigation ───────────────────────────────────── -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">Wander<span>lust</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="index.html#results-section" class="nav-cta">Explore</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── Hero Section ─────────────────────────────────── -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Your Journey Begins Here</p>
+      <h1>Travel the World,<br><em>Your Way</em></h1>
+      <p class="hero-subtitle">
+        Handpicked destinations, hidden gems, and expert travel inspiration
+        for the curious, the bold, and the endlessly restless.
+      </p>
+
+      <!-- Search Bar -->
+      <div class="search-container">
+        <div class="search-icon">🔍</div>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search beaches, temples, Egypt, Japan…"
+          autocomplete="off"
+          aria-label="Search destinations"
+        />
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <!-- Hint Tags -->
+      <div class="search-hints">
+        <span class="hint-tag" data-term="beach">🏖 Beach</span>
+        <span class="hint-tag" data-term="temple">🛕 Temple</span>
+        <span class="hint-tag" data-term="Egypt">🇪🇬 Egypt</span>
+        <span class="hint-tag" data-term="Japan">🇯🇵 Japan</span>
+        <span class="hint-tag" data-term="Iceland">🇮🇸 Iceland</span>
+        <span class="hint-tag" data-term="Morocco">🇲🇦 Morocco</span>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      Scroll
+    </div>
+  </section>
+
+  <!-- ── Search Results ────────────────────────────────── -->
+  <section id="results-section">
+    <div class="results-header">
+      <p class="results-label">Search Results</p>
+      <h2>Destinations for <em id="resultsQuery">your search</em></h2>
+    </div>
+    <div id="resultsContainer"></div>
+  </section>
+
+  <!-- ── Featured Destinations ─────────────────────────── -->
+  <section class="featured-section">
+    <div class="section-header">
+      <div>
+        <p class="section-label">Editor's Picks</p>
+        <h2>Featured <em>Destinations</em></h2>
+      </div>
+      <a class="section-link" onclick="document.getElementById('searchInput').focus(); window.scrollTo({top:0,behavior:'smooth'})">
+        View All →
+      </a>
+    </div>
+
+    <div class="featured-grid">
+      <!-- Big card -->
+      <div class="feat-card" onclick="if(document.getElementById('searchInput')){document.getElementById('searchInput').value='Japan';document.getElementById('searchBtn').click();}">
+        <img
+          src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=900&q=80"
+          alt="Kyoto Bamboo Grove, Japan"
+          loading="lazy"
+        />
+        <div class="feat-overlay">
+          <p class="feat-cat">Nature & Culture</p>
+          <h3 class="feat-title">Kyoto's Bamboo Groves</h3>
+          <p class="feat-loc">Arashiyama, Japan</p>
+        </div>
+      </div>
+
+      <!-- Small card 1 -->
+      <div class="feat-card" onclick="if(document.getElementById('searchInput')){document.getElementById('searchInput').value='Egypt';document.getElementById('searchBtn').click();}">
+        <img
+          src="https://images.unsplash.com/photo-1539768942893-daf853ebf11b?w=700&q=80"
+          alt="Pyramids of Giza, Egypt"
+          loading="lazy"
+        />
+        <div class="feat-overlay">
+          <p class="feat-cat">Ancient Wonder</p>
+          <h3 class="feat-title">Pyramids of Giza</h3>
+          <p class="feat-loc">Cairo, Egypt</p>
+        </div>
+      </div>
+
+      <!-- Small card 2 -->
+      <div class="feat-card" onclick="if(document.getElementById('searchInput')){document.getElementById('searchInput').value='beach';document.getElementById('searchBtn').click();}">
+        <img
+          src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=700&q=80"
+          alt="Maldives Beach"
+          loading="lazy"
+        />
+        <div class="feat-overlay">
+          <p class="feat-cat">Paradise Beach</p>
+          <h3 class="feat-title">Maldives Atolls</h3>
+          <p class="feat-loc">North Malé Atoll, Maldives</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Stats ─────────────────────────────────────────── -->
+  <section class="stats-strip">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-num" data-count="180" data-suffix="+">0+</div>
+        <p class="stat-label">Countries Covered</p>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-count="2400" data-suffix="+">0+</div>
+        <p class="stat-label">Destinations</p>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-count="50000" data-suffix="+">0+</div>
+        <p class="stat-label">Happy Travellers</p>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-count="12" data-suffix="">0</div>
+        <p class="stat-label">Years of Experience</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Categories ────────────────────────────────────── -->
+  <section class="categories-section">
+    <div style="text-align:center; margin-bottom:3.5rem;">
+      <p class="section-label" style="justify-content:center;display:flex;">Browse by Type</p>
+      <h2 class="section-title" style="font-family:var(--font-display);font-size:clamp(1.9rem,3.5vw,2.6rem);font-weight:400;color:var(--navy);margin-top:.7rem;">
+        What are you <em style="font-style:italic;">looking for?</em>
+      </h2>
+    </div>
+    <div class="category-grid">
+      <div class="cat-card" data-search="beach">
+        <span class="cat-icon">🏖</span>
+        <h3 class="cat-title">Beaches & Islands</h3>
+        <p class="cat-desc">Crystal waters, white sand, and endless sunshine across the world's most stunning coastlines.</p>
+      </div>
+      <div class="cat-card" data-search="temple">
+        <span class="cat-icon">🛕</span>
+        <h3 class="cat-title">Temples & Ruins</h3>
+        <p class="cat-desc">Ancient wonders, sacred shrines, and millennia of history waiting to be explored.</p>
+      </div>
+      <div class="cat-card" data-search="Iceland">
+        <span class="cat-icon">🌌</span>
+        <h3 class="cat-title">Natural Wonders</h3>
+        <p class="cat-desc">Northern lights, glaciers, volcanoes, and landscapes that defy imagination.</p>
+      </div>
+      <div class="cat-card" data-search="Italy">
+        <span class="cat-icon">🏛</span>
+        <h3 class="cat-title">Culture & History</h3>
+        <p class="cat-desc">Art, architecture, cuisine, and traditions that have shaped civilisation for centuries.</p>
+      </div>
+      <div class="cat-card" data-search="Morocco">
+        <span class="cat-icon">🐪</span>
+        <h3 class="cat-title">Desert Adventures</h3>
+        <p class="cat-desc">Dune seas, ancient caravansaries, and star-filled skies in the world's great deserts.</p>
+      </div>
+      <div class="cat-card" data-search="Peru">
+        <span class="cat-icon">🏔</span>
+        <h3 class="cat-title">Mountains & Treks</h3>
+        <p class="cat-desc">Epic trails, lost cities, and summit views that make every step worthwhile.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">Wander<span>lust</span></a>
+        <p>Your trusted guide to the world's most extraordinary destinations. Travel thoughtfully, explore boldly.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#" onclick="document.getElementById('searchInput').value='beach';document.getElementById('searchBtn').click();window.scrollTo({top:0,behavior:'smooth'});return false;">Beaches</a></li>
+          <li><a href="#" onclick="document.getElementById('searchInput').value='temple';document.getElementById('searchBtn').click();window.scrollTo({top:0,behavior:'smooth'});return false;">Temples</a></li>
+          <li><a href="#" onclick="document.getElementById('searchInput').value='Japan';document.getElementById('searchBtn').click();window.scrollTo({top:0,behavior:'smooth'});return false;">Japan</a></li>
+          <li><a href="#" onclick="document.getElementById('searchInput').value='Iceland';document.getElementById('searchBtn').click();window.scrollTo({top:0,behavior:'smooth'});return false;">Iceland</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Destinations</h4>
+        <ul>
+          <li><a href="index.html?q=Egypt">Egypt</a></li>
+          <li><a href="index.html?q=Morocco">Morocco</a></li>
+          <li><a href="index.html?q=Italy">Italy</a></li>
+          <li><a href="index.html?q=Peru">Peru</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Wanderlust. Crafted with ❤️ for travellers everywhere.</p>
+      <div class="social-links">
+        <a href="#" class="social-link" aria-label="Instagram">📸</a>
+        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+        <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
